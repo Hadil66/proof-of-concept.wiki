@@ -1,4 +1,6 @@
 # Maandag 3 mei
+> Een interactieve tool te ontwikkelen die de statische infographic van TNO transformeert naar een dynamische omgeving.
+
 ## Definitions of done
 *  Je hebt gewerkt volgens de verschillende fases van de development-lifecycle en je hebt je werk gedocumenteerd in de Readme en Wiki
 *  Je toont aan dat je in de analysefase verschillende methoden en technieken hebt ingezet om te inventariseren wat er moet gebeuren
