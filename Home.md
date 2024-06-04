@@ -26,3 +26,8 @@
 
 # Dinsdag 4 juni
 ## Ontwerpen
+#### Breakdownschets
+<img src="https://github.com/Hadil24A/proof-of-concept/assets/144008714/c976d637-415d-43ca-88c6-db90e416a0da" width="600px">
+
+## Bouwen
+IK ben als eerst begonnen met het project opzetten met Node, Express en EJS. Ook heb ik de data in de API ingevoerd.
