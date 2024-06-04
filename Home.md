@@ -16,11 +16,11 @@
 <img src="https://github.com/Hadil24A/proof-of-concept/assets/144008714/190444ed-412f-482e-ba3f-24a48e5a4401" width="400px"> 
 
 #### Debriefing
-<img src="" width="400px"> 
+<img src="https://github.com/Hadil24A/proof-of-concept/assets/144008714/ab5ea8d0-bcbc-49c6-9441-eb6b2318f1fa" width="400px"> 
 
 **Antwoord debriefing**
 
-<img src="" width="400px">
+<img src="https://github.com/Hadil24A/proof-of-concept/assets/144008714/9ae4ea50-6ddf-4a6d-928d-12f532792036" width="400px">
 
 [Figma bestand](https://www.figma.com/design/q5XRoiFZq9mxwyUWTVFjsQ/Infographic-Exposense?node-id=1-9&t=92O4rV3aK7Ra1jBb-0)
 
