@@ -30,4 +30,11 @@
 <img src="https://github.com/Hadil24A/proof-of-concept/assets/144008714/c976d637-415d-43ca-88c6-db90e416a0da" width="600px">
 
 ## Bouwen
-IK ben als eerst begonnen met het project opzetten met Node, Express en EJS. Ook heb ik de data in de API ingevoerd.
+Ik ben als eerst begonnen met het project opzetten met Node, Express en EJS. 
+
+<img src="https://github.com/Hadil24A/proof-of-concept/assets/144008714/558f5467-a2c4-43ff-b0fd-ee464cd5dd7b" width="600px">
+
+Ook ben ik begonnen met de data in Directus in te voeren.
+
+<img src="https://github.com/Hadil24A/proof-of-concept/assets/144008714/23f892ea-fc55-4dbc-a294-2690f0e59825" width="600px">
+
