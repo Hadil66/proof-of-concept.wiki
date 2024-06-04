@@ -38,3 +38,10 @@ Ook ben ik begonnen met de data in Directus in te voeren.
 
 <img src="https://github.com/Hadil24A/proof-of-concept/assets/144008714/23f892ea-fc55-4dbc-a294-2690f0e59825" width="600px">
 
+Als laatste heb ik de kleuren en andere elementen toegevoegd aan de `:root`.
+
+## Integreren 
+
+[Commit 1](https://github.com/Hadil24A/proof-of-concept/commit/9a3c337df1adf8f9c0defb39b6948694583e5a10)
+
+# Woensdag 4 juni
