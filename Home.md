@@ -1,3 +1,4 @@
+# Maandag 3 mei
 ## Definitions of done
 *  Je hebt gewerkt volgens de verschillende fases van de development-lifecycle en je hebt je werk gedocumenteerd in de Readme en Wiki
 *  Je toont aan dat je in de analysefase verschillende methoden en technieken hebt ingezet om te inventariseren wat er moet gebeuren
@@ -7,3 +8,19 @@
 *  Je toont aan dat je in de testfase verschillende methoden en technieken hebt ingezet om het ontwerp te testen en verbeteren
 *  De code staat op Github en heeft een live url
 
+## Analyseren
+**Aantekeningen tijdens de briefing**
+
+<img src="https://github.com/Hadil24A/proof-of-concept/assets/144008714/190444ed-412f-482e-ba3f-24a48e5a4401" width="400px"> 
+
+#### Debriefing
+<img src="" width="400px"> 
+
+**Antwoord debriefing**
+
+<img src="" width="400px">
+
+[Figma bestand](https://www.figma.com/design/q5XRoiFZq9mxwyUWTVFjsQ/Infographic-Exposense?node-id=1-9&t=92O4rV3aK7Ra1jBb-0)
+
+# Dinsdag 4 juni
+## Ontwerpen
