@@ -45,3 +45,8 @@ Als laatste heb ik de kleuren en andere elementen toegevoegd aan de `:root`.
 [Commit 1](https://github.com/Hadil24A/proof-of-concept/commit/9a3c337df1adf8f9c0defb39b6948694583e5a10)
 
 # Woensdag 4 juni
+## Ontwerpen 
+**Sitemap/ UML diagram als JavaScript uit staat of niet werkt.
+
+<img src="https://github.com/Hadil24A/proof-of-concept/assets/144008714/0ac5680f-cb92-448a-8a72-2329336c5aeb" width="600px">
+
