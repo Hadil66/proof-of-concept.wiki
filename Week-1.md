@@ -175,5 +175,7 @@ Als laatst heb ik de server.js aangepast.
 # Donderdag 6 juni
 ## Analyseren
 **To-do:**
-☐ svg's in partials
-☐
+* svg's in partials
+* svg infographic
+* popover / pop-up
+* mobile styling
