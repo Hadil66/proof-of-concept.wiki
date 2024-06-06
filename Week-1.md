@@ -1,4 +1,4 @@
-# Maandag 3 mei
+# Maandag 3 juni
 > Een interactieve tool te ontwikkelen die de statische infographic van TNO transformeert naar een dynamische omgeving.
 
 ## Definitions of done
@@ -155,7 +155,7 @@ Als laatste heb ik de kleuren en andere elementen toegevoegd aan de `:root`.
 
 [Commit 1](https://github.com/Hadil24A/proof-of-concept/commit/9a3c337df1adf8f9c0defb39b6948694583e5a10)
 
-# Woensdag 4 juni
+# Woensdag 5 juni
 ## Analyseren
 Samen met mijn groepje heb ik de core functionaliteit en de vraag van de opdrachtgever onderzocht.
 
@@ -171,3 +171,9 @@ Als laatst heb ik de server.js aangepast.
 
 ## Integreren
 * [Commit 2](https://github.com/Hadil24A/proof-of-concept/commit/11bebdf102cbb4efd69fbdf8ed187d128d315fb7)
+
+# Donderdag 6 juni
+## Analyseren
+**To-do:**
+☐ svg's in partials
+☐
