@@ -166,10 +166,10 @@ Als laatste heb ik de kleuren en andere elementen toegevoegd aan de `:root`.
 ## Analyseren
 Samen met mijn groepje heb ik de core functionaliteit en de vraag van de opdrachtgever onderzocht.
 
-<img src="https://github.com/Hadil24A/proof-of-concept/assets/144008714/0aff7f71-042f-4f90-82fa-a3836075b553"width= "400px">
+<img src="https://github.com/Hadil24A/proof-of-concept/assets/144008714/0aff7f71-042f-4f90-82fa-a3836075b553" width= "400px">
 
 ## Ontwerpen 
-**Sitemap/ UML diagram als JavaScript uit staat of niet werkt.
+**Sitemap/ UML diagram als JavaScript uit staat of niet werkt.**
 
 <img src="https://github.com/Hadil24A/proof-of-concept/assets/144008714/0ac5680f-cb92-448a-8a72-2329336c5aeb" width="600px">
 
