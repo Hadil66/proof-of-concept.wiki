@@ -186,3 +186,10 @@ Als laatst heb ik de server.js aangepast.
 * svg infographic
 * popover / pop-up
 * mobile styling
+
+## Bouwen
+
+
+## Integreren
+[Commit 2](https://github.com/Hadil24A/proof-of-concept/commit/36e9b03d18496dbe9d3a68a95b5d264e31e54296#diff-46467272678c3da621692b13b96d47ed25128fa8027d8dbedd84684c6336fb51)
+
