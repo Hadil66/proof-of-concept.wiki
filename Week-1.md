@@ -203,4 +203,7 @@ Ik heb de data ingeladen en een popover gemaakt voor meer informatie.
 
 # Vrijdag 7 juni
 ## Bouwen 
-- issue geclosed (partials)
+Ik heb als [Issue](https://github.com/Hadil24A/proof-of-concept/issues/2) ontvangen dat het handiger is om partials te gebruiken.  
+Dat vond ik ook en deze issue is nu ook geclosed.
+
+
