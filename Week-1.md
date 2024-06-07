@@ -190,12 +190,25 @@ Als laatst heb ik de server.js aangepast.
 
 ## Bouwen
 **EJS + server.js:**
+Ik heb de data ingeladen en een popover gemaakt voor meer informatie.
+```
+    <% tno.forEach(tno => {%>
+        <p><%= tno.intro%></p>
+        <article popover id="moreInf">
+
+            <% tno.chapters.forEach(chapter => {%>
+                <p><%= chapter.id%> <%= chapter.title%></p>
+                <img src="/images/<%= chapter.id %>.<%= chapter.title %>.svg" alt="<%= chapter.title %>">
+                <%= chapter.content%>
+            <% }) %>
+        </article>
+    <% }) %>
+```
 
 [Commit 2](https://github.com/Hadil24A/proof-of-concept/commit/adca9995f949fb9e51fa9349072defedad6cbd53)
 
 ## Bouwen
 **Styling:**
-
 ## Integreren
 [Commit 3](https://github.com/Hadil24A/proof-of-concept/commit/36e9b03d18496dbe9d3a68a95b5d264e31e54296#diff-46467272678c3da621692b13b96d47ed25128fa8027d8dbedd84684c6336fb51)
 
