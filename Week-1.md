@@ -188,8 +188,13 @@ Als laatst heb ik de server.js aangepast.
 * mobile styling
 
 ## Bouwen
+**EJS + server.js:**
 
+[Commit 2](https://github.com/Hadil24A/proof-of-concept/commit/adca9995f949fb9e51fa9349072defedad6cbd53)
+
+## Bouwen
+**Styling:**
 
 ## Integreren
-[Commit 2](https://github.com/Hadil24A/proof-of-concept/commit/36e9b03d18496dbe9d3a68a95b5d264e31e54296#diff-46467272678c3da621692b13b96d47ed25128fa8027d8dbedd84684c6336fb51)
+[Commit 3](https://github.com/Hadil24A/proof-of-concept/commit/36e9b03d18496dbe9d3a68a95b5d264e31e54296#diff-46467272678c3da621692b13b96d47ed25128fa8027d8dbedd84684c6336fb51)
 
