@@ -196,14 +196,11 @@ Ik heb de data ingeladen en een popover gemaakt voor meer informatie.
 
 [Commit 2](https://github.com/Hadil24A/proof-of-concept/commit/adca9995f949fb9e51fa9349072defedad6cbd53)
 
-## Bouwen
-**Styling:**
-## Integreren
+## Bouwen en integreren
+Ik heb wat basic styling toegevoegd.
 [Commit 3](https://github.com/Hadil24A/proof-of-concept/commit/36e9b03d18496dbe9d3a68a95b5d264e31e54296#diff-46467272678c3da621692b13b96d47ed25128fa8027d8dbedd84684c6336fb51)
 
 # Vrijdag 7 juni
 ## Bouwen 
 Ik heb als [Issue](https://github.com/Hadil24A/proof-of-concept/issues/2) ontvangen dat het handiger is om partials te gebruiken.  
 Dat vond ik ook en deze issue is nu ook geclosed.
-
-
