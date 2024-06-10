@@ -65,3 +65,24 @@ document.addEventListener('DOMContentLoaded', () => {
     });
 });
 ```
+
+Vervolgens heb ik de images  progressive enhanced  door ze een nieuwe format te geven, namelijk avif en webp.
+
+```
+<picture>
+  <source type="image/avif" srcset="/images/closeButton.avif">
+  <source type="image/webp" srcset="/images/closeButton.webp">
+  <img class="popupImage" src="/images/closeButton.svg" alt="close popup">
+</picture> 
+```
+## Integreren 
+[Commit 4](https://github.com/Hadil24A/proof-of-concept/commit/9337c2f278890c1d88548862595e9181a05376dd)
+
+## Bouwen
+Ook heb ik lazy loading toegevoegd aan de images in de pop-up.
+```
+<img class="popupImage" src="/images/closeButton.svg" alt="close popup" loading="lazy">
+```
+
+## Integreren
+[Commit 5](https://github.com/Hadil24A/proof-of-concept/commit/5847605d3cd513b14195076c4b352301d8540abc)
