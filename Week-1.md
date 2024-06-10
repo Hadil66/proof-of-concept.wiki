@@ -204,3 +204,6 @@ Ik heb wat basic styling toegevoegd.
 ## Bouwen 
 Ik heb als [Issue](https://github.com/Hadil24A/proof-of-concept/issues/2) ontvangen dat het handiger is om partials te gebruiken.  
 Dat vond ik ook en deze issue is nu ook geclosed.
+
+
+commit https://github.com/Hadil24A/proof-of-concept/commit/87a3ce7e7798c8aa5906d7ce86620b1c6dd7aa96
