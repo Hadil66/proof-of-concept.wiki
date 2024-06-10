@@ -205,5 +205,46 @@ Ik heb wat basic styling toegevoegd.
 Ik heb als [Issue](https://github.com/Hadil24A/proof-of-concept/issues/2) ontvangen dat het handiger is om partials te gebruiken.  
 Dat vond ik ook en deze issue is nu ook geclosed.
 
+# Weekend 7-9 juni
+## Integreren
+[Commit 3](https://github.com/Hadil24A/proof-of-concept/commit/87a3ce7e7798c8aa5906d7ce86620b1c6dd7aa96)
 
-commit https://github.com/Hadil24A/proof-of-concept/commit/87a3ce7e7798c8aa5906d7ce86620b1c6dd7aa96
+## Bouwen ⬏
+Ik heb de popover gestyled.
+```
+.popoverButton {
+    border-radius: 50%;
+    cursor: pointer;
+    background: var(--warning-50);
+    border: none;
+    width: 24px;
+    font-size: 20px;
+    margin: 1em;
+    animation: buttonClickAnimation 1.5s infinite linear;
+}
+
+@keyframes buttonClickAnimation {
+  0%, 
+  100% { scale: 1; }
+  50% { scale: 1.1; }
+}
+
+  .moreInf-1, 
+  .moreInf-2, 
+  .moreInf-3, 
+  .moreInf-4, 
+  .moreInf-5 {
+    padding: 2em;
+  }
+
+  .popup {
+    width: 326px;
+    border: none;
+    background: var(--tno-grey);
+  }
+
+  .popup .title {
+    color: var(--tno-blue);
+    font-weight: 600px;
+  }
+```
