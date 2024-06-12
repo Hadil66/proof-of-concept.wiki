@@ -86,3 +86,13 @@ Ook heb ik lazy loading toegevoegd aan de images in de pop-up.
 
 ## Integreren
 [Commit 5](https://github.com/Hadil24A/proof-of-concept/commit/5847605d3cd513b14195076c4b352301d8540abc)
+
+# Woensdag 12 juni
+## Bouwen
+
+- infographic met button (mobile version)
+
+**To do:**
+* images niet zichtbaar (avif en webp)
+* button die naar beneden scrollt als je op de button klikt
+* 
