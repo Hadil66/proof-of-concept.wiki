@@ -100,3 +100,12 @@ Ook heb ik lazy loading toegevoegd aan de images in de pop-up.
 # Donderdag 13 juni
 ## Bouwen
 Het is toch niet zo handig dat de buttons en infographic geen 1 geheel zijn. Het is namelijk niet responsive aangezien ik position absolute moet gebruiken. Ook kan ik de infographic niet animeren. Ik ben daarom opnieuw begonnen met coderen. 
+
+De bedoeling is dat de openPopup-knoppen op de infographic SVG worden geplaatst. De infographic is responsief en schaalt dus mee met het scherm. Ik heb de buttons nu met `foreignobject` in de svg geplaatst.
+```
+<foreignObject x="25" y="100" width="50" height="50">
+    <button class="openPopup" data-popup-id="moreInf-1">+</button>
+</foreignObject>
+```
+## Integreren 
+[Commit 6](https://github.com/Hadil24A/proof-of-concept/commit/e43f0103fd6f6d76df103dd08fef8ead6fda6f76)
