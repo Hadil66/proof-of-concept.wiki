@@ -96,3 +96,7 @@ Ook heb ik lazy loading toegevoegd aan de images in de pop-up.
 * images niet zichtbaar (avif en webp)
 * button die naar beneden scrollt als je op de button klikt
 * 
+
+# Donderdag 13 juni
+## Bouwen
+Het is toch niet zo handig dat de buttons en infographic geen 1 geheel zijn. Het is namelijk niet responsive aangezien ik position absolute moet gebruiken. Ook kan ik de infographic niet animeren. Ik ben daarom opnieuw begonnen met coderen. 
