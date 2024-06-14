@@ -122,4 +122,9 @@ Je hebt laatst in de krant gelezen dat blootstelling aan fijnstof kan leiden tot
 Anna-Kyra las als eerste de introtekst. Daarna zag ze knoppen op de infographic en klikte erop. Ze kon niet zien dat er een pop-up werd geopend omdat deze onder in de pagina verscheen. Ik vroeg hoe het duidelijker kon en ze stelde voor om een link toe te voegen die naar de pop-up scrollt.
 
 #### Gebruiker 2; Lisa:
- 
+Lisa scant als eerst de introtekst en gaat direct verder naar de infographic. Ze ziet dat de infographic wordt afgesneden. Daarna merkt ze de bewegende plusjes op. Ze klikt er op en ziet  een pop-up linksonder verschijnen. Lisa sluit de pop-up. Ook klikt  weer op het plusje om de pop-up  dicht te klappen.
+
+Ik heb doorgevraagd en Lisa geeft aan dat ze op de desktop versie veel witruimte ziet. 
+Dat klopt ook omdat ik nog een aantal SVG’s moet plaatsen op de desktop versie. 
+
+Ik vroeg ook of ze het beter zou vinden als je door opnieuw op de plusjes te klikken de pop-up weer kunt sluiten, en dat vond ze een goed idee. Daarnaast vindt ze dat de site ankers mist, wat voor meer overzicht zou zorgen.
