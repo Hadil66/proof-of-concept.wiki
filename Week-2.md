@@ -109,3 +109,13 @@ De bedoeling is dat de openPopup-knoppen op de infographic SVG worden geplaatst.
 ```
 ## Integreren 
 [Commit 6](https://github.com/Hadil24A/proof-of-concept/commit/e43f0103fd6f6d76df103dd08fef8ead6fda6f76)
+
+# Vrijdag 14 juni
+## Testen; User test
+### Taak: 
+De gebruiker wil meer informatie over fijnstof.
+
+### Scenario 
+Je hebt laatst in de krant gelezen dat blootstelling aan fijnstof kan leiden tot ernstig menselijk leed en hoge kosten voor de samenleving. Je begint je zorgen te maken en wilt meer te weten komen over waar fijnstof vrijkomt.
+
+#### Gebruiker 1: 
