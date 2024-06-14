@@ -121,4 +121,5 @@ Je hebt laatst in de krant gelezen dat blootstelling aan fijnstof kan leiden tot
 #### Gebruiker 1; Anna-kyra: 
 Anna-Kyra las als eerste de introtekst. Daarna zag ze knoppen op de infographic en klikte erop. Ze kon niet zien dat er een pop-up werd geopend omdat deze onder in de pagina verscheen. Ik vroeg hoe het duidelijker kon en ze stelde voor om een link toe te voegen die naar de pop-up scrollt.
 
-#### Gebruiker 2; : 
+#### Gebruiker 2; Lisa:
+ 
