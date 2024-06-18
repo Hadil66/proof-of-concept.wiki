@@ -16,3 +16,10 @@ Om de site ook te laten werken zonder JavaScript heb ik ``a href`` gemaakt van d
 [Commit 8](https://github.com/Hadil24A/proof-of-concept/commit/6a105d1e56865075166eed3de83a5ca75330fe6e)
 
 #### [Live URL](https://proof-of-concept-jb4m.onrender.com/)
+
+# Dinsdag 18 juni 
+## Bouwen
+
+
+**Bronnen**:
+* https://ryanmulligan.dev/blog/detect-js-support-in-css/
