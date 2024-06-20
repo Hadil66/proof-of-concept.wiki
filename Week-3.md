@@ -34,6 +34,10 @@ Ik heb een toegankelijkheidstest uitgevoerd en kreeg een score van 100 🎉
 Vervolgens heb ik ook de performance getest en daar uit kwam een score van 98.
 <img src="https://i.imgur.com/pmoT5EO.png" width="500px">
 
+## Analyseren
+Ook heb ik onderzoek gedaan naar [same-document view transitions](https://developer.chrome.com/docs/web-platform/view-transitions/same-document?hl=nl#:~:text=When%20a%20view%20transition%20runs,Chrome%20as%20of%20Chrome%20111). Mijn plan was om dit in mijn site te implementeren, maar helaas ben ik er niet aan toegekomen.
+
+
 ## Bouwen 
 Als laatst heb ik een paar kleine dingen aangepast zoals de svg height, margin en overflow.
 
