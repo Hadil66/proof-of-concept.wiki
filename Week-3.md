@@ -26,6 +26,11 @@ Als JavaScript is uitgeschakeld, heb ik een andere styling dan wanneer het is in
 **Bronnen**:
 * https://ryanmulligan.dev/blog/detect-js-support-in-css/
 
+## Schetsen
+Ik wilde de andere SVG's ook op de site plaatsen en heb bedacht om `display: grid;` te gbruiken. Daarnaast heb ik een schets gemaakt om dit te verduidelijken.
+
+<img src="https://github.com/Hadil66/proof-of-concept/assets/144008714/bf58f04d-8670-484b-b77a-4e2fa9dd4273" width="500px">  
+
 # Woensdag 19 juni
 ## Testen
 Ik heb een toegankelijkheidstest uitgevoerd en kreeg een score van 100 🎉
