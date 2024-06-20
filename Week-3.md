@@ -34,3 +34,12 @@ Ik heb een toegankelijkheidstest uitgevoerd en kreeg een score van 100 🎉
 Vervolgens heb ik ook de performance getest en daar uit kwam een score van 98.
 <img src="https://i.imgur.com/pmoT5EO.png" width="500px">
 
+## Bouwen 
+Als laatst heb ik een paar kleine dingen aangepast zoals de svg height, margin en overflow.
+
+# Donderdag 20 juni
+## Sprint review met de opdrachtgever
+* Leuke animaties in de SVG
+* Het plusje is niet gecentreerd
+* Interessant hoe iedereen een andere methode heeft gebruikt voor gevallen waarin JavaScript niet beschikbaar is (trouwens ook iets dat ze niet doen)
+
