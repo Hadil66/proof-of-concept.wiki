@@ -177,6 +177,11 @@ Als laatst heb ik de server.js aangepast.
 * popover / pop-up
 * mobile styling
 
+## Schetsen
+Om het voor mezelf te verduidelijken, heb ik een schets gemaakt van de pop-up en welke data ik moet inladen.
+
+<img src="https://github.com/Hadil66/proof-of-concept/assets/144008714/e6a35dc0-1501-4db9-aac0-ce36aec65e04" width="500px"> 
+
 ## Bouwen
 **EJS + server.js:**
 Ik heb de data ingeladen en een popover gemaakt voor meer informatie.
