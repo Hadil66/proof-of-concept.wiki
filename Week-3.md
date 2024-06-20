@@ -19,7 +19,18 @@ Om de site ook te laten werken zonder JavaScript heb ik ``a href`` gemaakt van d
 
 # Dinsdag 18 juni 
 ## Bouwen
-
-
+Als JavaScript is uitgeschakeld, heb ik een andere styling dan wanneer het is ingeschakeld. Ik heb opgezocht hoe je JavaScript-detectie in CSS kunt doen. (zie bron) 
+```
+@media (scripting: enabled)  
+```
 **Bronnen**:
 * https://ryanmulligan.dev/blog/detect-js-support-in-css/
+
+# Woensdag 19 juni
+## Testen
+Ik heb een toegankelijkheidstest uitgevoerd en kreeg een score van 100 🎉
+<img src="https://i.imgur.com/NwubxFJ.png" width="500px">
+
+Vervolgens heb ik ook de performance getest en daar uit kwam een score van 98.
+<img src="https://i.imgur.com/pmoT5EO.png" width="500px">
+
