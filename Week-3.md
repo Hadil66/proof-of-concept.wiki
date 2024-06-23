@@ -68,3 +68,5 @@ if (document.startViewTransition) {
 ```
 ## Integreren
 [Commit](https://github.com/Hadil66/proof-of-concept/commit/20ff593869b25c12855155c7daa7c8ae57dc7a90)
+
+De buttons scrollen nu niet meer naar de pop-ups.
