@@ -52,3 +52,19 @@ Als laatst heb ik een paar kleine dingen aangepast zoals de svg height, margin e
 * Het plusje is niet gecentreerd
 * Interessant hoe iedereen een andere methode heeft gebruikt voor gevallen waarin JavaScript niet beschikbaar is (trouwens ook iets dat ze niet doen)
 
+
+# Zondag 23 juni 
+## Bouwen
+Ik heb view transitions toegevoegd.
+```
+if (document.startViewTransition) {
+  document.startViewTransition(function () {
+    popupElement.classList.toggle('active')
+})
+
+} else {
+  popupElement.classList.toggle('active')      
+}
+```
+## Integreren
+[Commit](https://github.com/Hadil66/proof-of-concept/commit/20ff593869b25c12855155c7daa7c8ae57dc7a90)
